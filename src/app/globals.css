@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  @apply bg-surface-0 text-white antialiased;
+}
+
+/* High-contrast bento surfaces */
+.bento-surface {
+  @apply bg-surface-1 border border-[#222];
+}
+
+/* CSS vars for crisp 1px borders */
+:root {
+  --border-222: #222;
+}
+
+/* Subtle animated background (MagicUI-ish, no dependency) */
+.bg-animated-grid {
+  background-image: radial-gradient(closest-side, rgba(91, 92, 255, 0.14), rgba(0, 0, 0, 0)),
+    linear-gradient(to right, rgba(34, 34, 34, 0.7) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(34, 34, 34, 0.6) 1px, transparent 1px);
+  background-size: 1200px 1200px, 56px 56px, 56px 56px;
+  background-position: 20% 10%, 0 0, 0 0;
+}
+
